@@ -1,0 +1,129 @@
+ <!DOCTYPE html>
+<html>
+<head>
+<title>Happy Birthday Apps</title>
+
+<style>
+body{
+    margin:0;
+    font-family:'Segoe UI',sans-serif;
+    background:linear-gradient(135deg,#0f2027,#203a43,#2c5364);
+    color:white;
+    text-align:center;
+}
+
+/* card */
+.card{
+    margin:80px auto;
+    width:70%;
+    background:rgba(255,255,255,0.08);
+    padding:40px;
+    border-radius:20px;
+    backdrop-filter:blur(8px);
+    box-shadow:0 0 25px rgba(0,0,0,0.4);
+    animation:fadeIn 2s ease;
+}
+
+@keyframes fadeIn{
+    from{opacity:0;transform:translateY(40px);}
+    to{opacity:1;transform:translateY(0);}
+}
+
+h1{
+    font-size:55px;
+    text-shadow:0 0 20px #6dd5fa;
+}
+
+.poem{
+    font-size:22px;
+    line-height:1.7;
+    margin:30px 0;
+}
+
+/* gift button */
+.giftBtn{
+    background:#1e90ff;
+    border:none;
+    padding:18px 35px;
+    font-size:22px;
+    color:white;
+    border-radius:12px;
+    cursor:pointer;
+    transition:0.3s;
+}
+
+.giftBtn:hover{
+    transform:scale(1.1);
+    background:#3aa6ff;
+}
+
+/* video container hidden */
+#videoBox{
+    display:none;
+    margin-top:30px;
+    animation:pop 1s ease;
+}
+
+@keyframes pop{
+    from{transform:scale(0.5);opacity:0;}
+    to{transform:scale(1);opacity:1;}
+}
+
+video{
+    width:70%;
+    border-radius:15px;
+    box-shadow:0 0 20px black;
+}
+
+.footer{
+    margin-top:30px;
+    font-size:20px;
+}
+</style>
+
+</head>
+
+<body>
+
+<div class="card">
+
+<h1>🎉 Happy Birthday Apps 🎂</h1>
+
+<div class="poem">
+A father strong, a heart so kind,<br>
+The greatest guide we could ever find.<br><br>
+
+Through every step, through joy and cheer,<br>
+You fill our lives with love each year.<br><br>
+
+Today we celebrate you in every way,<br>
+Wishing happiness on your special day.
+</div>
+
+<h2>🎁 A Special Surprise</h2>
+
+<button class="giftBtn" onclick="openGift()">Open Gift</button>
+
+<div id="videoBox">
+<h2>🎥 Birthday Surprise</h2>
+
+<video controls>
+<source src="birthdayvideo.mp4" type="video/mp4">
+</video>
+</div>
+
+<div class="footer">
+With lots of love ❤️<br>
+<b>Jeshu</b>
+</div>
+
+</div>
+
+<script>
+function openGift(){
+document.getElementById("videoBox").style.display="block";
+}
+</script>
+
+</body>
+</html>
